@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>The Moxley Bakery</title>
+</head>
+<body>
+    <h1 style="text-align: center;">The Moxley Bakery</h1>
+    <br>
+    <h2 style="text-align: center;">Welcome to the Moxley Bakery - Nashville-based small business delivering home-baked items</h2>
+    <br>
+    <h3 style="text-align: center;">Click Here to Submit an Order!</h3>
+    
+  
+  <div class="mytabs">
+    <input type="radio" id="tabfree" name="mytabs" checked="checked">
+    <label for="tabfree">Our Services</label>
+    <div class="tab">
+        <section style="color: blueviolet;">
+
+            <h2>Baked items</h2>
+            <br>
+            
+            <p>Cookies</p>
+            <p>Check out this muh: <a href="https://www.earthobservatory.nasa.gov/features/CarbonCycle">Carbon Cylce</a>.</p>
+            <p>Another really cool Earth cycle that pumps me up: <a href="https://www.khanacademy.org/science/cosmology-and-astronomy/earth-history-topic/earth-title-topic/v/milankovitch-cycles-precession-and-obliquity">Milankovitch Cycles</a>.</p>
+
+           <p>Cakes</p>
+            <p>Check out this muh: <a href="https://www.earthobservatory.nasa.gov/features/CarbonCycle">Carbon Cylce</a>.</p>
+            <p>Another really cool Earth cycle that pumps me up: <a href="https://www.khanacademy.org/science/cosmology-and-astronomy/earth-history-topic/earth-title-topic/v/milankovitch-cycles-precession-and-obliquity">Milankovitch Cycles</a>.</p>
+            
+            <p>Pasteries</p>
+            <p>Check out this muh: <a href="https://www.earthobservatory.nasa.gov/features/CarbonCycle">Carbon Cylce</a>.</p>
+            <p>Another really cool Earth cycle that pumps me up: <a href="https://www.khanacademy.org/science/cosmology-and-astronomy/earth-history-topic/earth-title-topic/v/milankovitch-cycles-precession-and-obliquity">Milankovitch Cycles</a>.</p>
+                    
+    </div>
+
+     
+  <div class="mytabs">
+    <input type="radio" id="tabfree" name="mytabs" checked="checked">
+    <label for="tabfree">Reviews</label>
+    <div class="tab">
+        <section style="color: blueviolet;">
+<div class="mytabs">
+    <input type="radio" id="tabfree" name="mytabs" checked="checked">
+    <label for="tabfree">Follow us!</label>
+    <div class="tab">
+        <section style="color: blueviolet;">
+    
